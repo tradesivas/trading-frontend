@@ -1,0 +1,9 @@
+# Node
+node_modules/
+.env.local
+.env.*.local
+.next/
+.vscode/
+.DS_Store
+/build/
+/dist/
